@@ -1,0 +1,25 @@
+{
+  "name": "js-4_hw-6",
+  "version": "1.0.0",
+  "description": "Number-Guess Game!",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/*.html --no-cache --public-url ./",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MashaKarri/JS-4_HW-6.git"
+  },
+  "author": "Mariya Dovgalyuk",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MashaKarri/JS-4_HW-6/issues"
+  },
+  "homepage": "https://MashaKarri.github.io/JS-4_HW-6",
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "parcel": "^2.16.0"
+  }
+}
